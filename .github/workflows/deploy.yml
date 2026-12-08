@@ -4,6 +4,16 @@ on:
   push:
     branches: [main, draft, 'content/**']
 
+# Production deploys run one at a time. "queue: max" keeps every pending run
+# (up to 100) instead of cancelling the previously pending one, which is the
+# default. cancel-in-progress stays false so an upload in flight is never cut.
+# Preview branches (draft, content/**) get their own groups so they can
+# neither block nor displace a production deploy.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref_name == 'main' && 'production' || github.ref }}
+  cancel-in-progress: false
+  queue: max
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -28,7 +38,26 @@ jobs:
         if: github.ref_name != 'main'
         run: |
           printf '/*\n  X-Robots-Tag: noindex\n' >> dist/_headers
+      # Concurrency alone can't stop an older commit from deploying after a
+      # newer one (GitHub doesn't guarantee queue order, and a rerun of an old
+      # run can be queued late). So right before the production upload, skip
+      # it if this run's commit is no longer the tip of main.
+      - name: Skip production deploy if main has moved past this commit
+        id: tip
+        if: github.ref_name == 'main'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --quiet origin main
+          tip="$(git rev-parse origin/main)"
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "::notice::Skipping production deploy: $GITHUB_SHA is not the tip of main ($tip)."
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
       - run: npx --yes wrangler pages deploy dist --project-name=ranklabs --branch=${{ github.ref_name }}
+        if: github.ref_name != 'main' || steps.tip.outputs.deploy == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
