@@ -100,19 +100,74 @@ import { aiReadinessHonestyLine } from '../data/visibilityReport';
 </section>
 
 <section id="ads" class="py-20 sm:py-24 px-6 relative overflow-hidden" aria-labelledby="ads-title">
-  <div class="max-w-6xl mx-auto relative">
-    <div class="max-w-3xl mb-9 sm:mb-12">
+  <div class="max-w-6xl mx-auto relative grid md:grid-cols-2 gap-10 lg:gap-16 items-center">
+    <div class="min-w-0">
       <div aria-hidden="true" class="w-12 h-1 rounded-full bg-gradient-to-r from-purple-500 to-cyan-400 mb-6"></div>
-      <h2 id="ads-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.12] text-balance mb-5">See the ads we make.</h2>
-      <p class="text-muted text-base sm:text-lg leading-relaxed">Short videos built to get your business noticed on Google and in AI answers.</p>
+      <p class="text-sm text-cyan-300 font-mono mb-4">WHAT WE DO</p>
+      <h2 id="ads-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.12] text-balance mb-5">Get found where customers look.</h2>
+      <p class="text-muted text-base sm:text-lg leading-relaxed mb-5">Rank Labs is an SEO and AI Optimization team in Orlando, Florida. We work on the signals Google, Maps and AI assistants weigh when they decide which local business to show.</p>
+      <p class="text-muted text-base sm:text-lg leading-relaxed mb-8">From weekly SEO audits and keyword tracking to schema markup and direct answers, we help your business get found — and we report the leads we can track.</p>
+      <a href="/contact/?intent=free-audit" class="btn-primary text-base">See If You’re Getting Found on AI <span aria-hidden="true">→</span></a>
     </div>
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
-      <video class="w-full aspect-[9/16] object-cover rounded-2xl border border-white/10 bg-surface" controls playsinline preload="none" poster="/videos/ads/sep23.jpg" aria-label="Ad video 1"><source src="/videos/ads/sep23.mp4" type="video/mp4" /></video>
-      <video class="w-full aspect-[9/16] object-cover rounded-2xl border border-white/10 bg-surface" controls playsinline preload="none" poster="/videos/ads/oct14.jpg" aria-label="Ad video 2"><source src="/videos/ads/oct14.mp4" type="video/mp4" /></video>
-      <video class="w-full aspect-[9/16] object-cover rounded-2xl border border-white/10 bg-surface" controls playsinline preload="none" poster="/videos/ads/oct26.jpg" aria-label="Ad video 3"><source src="/videos/ads/oct26.mp4" type="video/mp4" /></video>
-      <video class="w-full aspect-[9/16] object-cover rounded-2xl border border-white/10 bg-surface" controls playsinline preload="none" poster="/videos/ads/dec01.jpg" aria-label="Ad video 4"><source src="/videos/ads/dec01.mp4" type="video/mp4" /></video>
+    <div class="w-full max-w-[360px] mx-auto min-w-0">
+      <video id="ads-video" class="w-full aspect-[9/16] object-contain rounded-2xl border border-white/10 bg-surface" controls playsinline preload="none" poster="/videos/ads/oct14.jpg" aria-label="Rank Labs short video featuring a Golden Doodle"><source src="/videos/ads/oct14.mp4" type="video/mp4" /></video>
+      <button id="ads-fullscreen" type="button" hidden aria-controls="ads-video" aria-label="Open Golden Doodle video in fullscreen" class="mt-3 min-h-[44px] rounded-lg border border-purple-400/50 bg-surface px-4 py-2 text-sm font-semibold text-white hover:bg-purple-500/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-400">⛶ Fullscreen</button>
+      <p id="ads-video-status" role="status" class="mt-2 text-sm text-muted" hidden></p>
     </div>
   </div>
+  <style is:inline>
+    /* Fullscreen uses the screen's proportions, not the inline 9:16 card. */
+    #ads-video:fullscreen {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
+      object-fit: contain;
+      object-position: center;
+      border: 0;
+      border-radius: 0;
+      background: #000;
+    }
+    #ads-video:-webkit-full-screen {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
+      object-fit: contain;
+      object-position: center;
+      border: 0;
+      border-radius: 0;
+      background: #000;
+    }
+  </style>
+  <script is:inline>
+    (() => {
+      const video = document.getElementById('ads-video');
+      const button = document.getElementById('ads-fullscreen');
+      const status = document.getElementById('ads-video-status');
+      const nativeFullscreen = typeof video.webkitEnterFullscreen === 'function';
+      const standardFullscreen = typeof video.requestFullscreen === 'function' && document.fullscreenEnabled;
+      button.hidden = !(nativeFullscreen || standardFullscreen);
+      button.addEventListener('click', () => {
+        status.hidden = true;
+        const showError = () => {
+          status.textContent = 'Start the video with its play control, then tap Fullscreen again.';
+          status.hidden = false;
+        };
+        try {
+          // iPhone's native player must be opened directly from the user tap.
+          // Do not await playback or metadata before calling this method.
+          if (nativeFullscreen) {
+            video.webkitEnterFullscreen();
+          } else if (standardFullscreen) {
+            video.requestFullscreen().catch(showError);
+          }
+        } catch {
+          showError();
+        }
+      });
+    })();
+  </script>
 </section>
 
 <section id="what-it-takes" class="py-20 sm:py-24 px-6 relative overflow-hidden" aria-labelledby="what-it-takes-title">
