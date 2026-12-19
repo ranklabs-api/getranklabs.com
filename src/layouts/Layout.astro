@@ -4,7 +4,7 @@ import Footer from '../components/Footer.astro';
 import ChatWidget from '../components/ChatWidget.astro';
 import '../styles/global.css';
 
-const { title = 'SEO, Maps & AI Optimization for Agencies — Rank Labs', description = 'SEO, Google Maps, and AI Optimization delivery for boutique web design and dev agencies—and local service businesses. Co-managed pilots and referrals.', image = '/og-image.png' } = Astro.props;
+const { title = 'Websites, Hosting & Search Delivery for Agencies — Rank Labs', description = 'Websites & hosting, SEO, Google Maps, and AI Optimization delivery for boutique web design and dev agencies—and local service businesses. Co-managed pilots and referrals.', image = '/og-image.png' } = Astro.props;
 
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
 const ogImageUrl = image.startsWith('http') ? image : new URL(image, Astro.site).href;
@@ -45,7 +45,7 @@ const ogImageUrl = image.startsWith('http') ? image : new URL(image, Astro.site)
           "url": "https://getranklabs.com",
           "logo": "https://getranklabs.com/logo.svg",
           "image": "https://getranklabs.com/og-image.png",
-          "description": "SEO, Google Maps and AI Optimization delivery for boutique web agencies and local service businesses.",
+          "description": "Websites & hosting, SEO, Google Maps, and AI Optimization delivery for boutique web agencies and local service businesses.",
           "telephone": "+14077438964",
           "email": "hello@getranklabs.com",
           "address": {
