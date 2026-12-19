@@ -1,104 +1,59 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Pricing from '../components/Pricing.astro';
 import { aiReadinessHonestyLine } from '../data/visibilityReport';
 ---
-
 <Layout>
-
-<!-- Hero -->
-<section class="relative pt-28 sm:pt-32 pb-14 sm:pb-20 px-6 overflow-hidden" aria-labelledby="hero-title">
-  <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_15%,rgba(99,102,241,0.14),transparent_65%)]"></div>
-
-  <div class="max-w-4xl mx-auto text-center relative">
-    <!-- Open typography gives the message room to wrap without a badge enclosure. -->
-    <p class="mb-7 sm:mb-8 text-xs sm:text-sm leading-relaxed">
-      <span aria-hidden="true" class="block w-8 h-px bg-purple-500 mx-auto mb-4"></span>
-      <span class="block sm:inline font-semibold tracking-wide text-[#22D3EE]">SEO, Maps, and AI Optimization</span>
-      <span class="hidden sm:inline text-muted"> — </span>
-      <span class="block sm:inline mt-1 sm:mt-0 text-muted">for local service businesses</span>
-    </p>
-
-    <h1 id="hero-title" class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.02] mb-7 sm:mb-8">
-      <span class="block text-white">Get Found.</span>
-      <span class="block text-[#A855F7]">Get Chosen.</span>
-      <span class="block text-[#3B82F6]">Get Customers.</span>
-    </h1>
-
-    <p class="text-xl sm:text-2xl font-semibold leading-snug tracking-tight text-white max-w-2xl mx-auto">
-      More calls, bookings and leads from people already looking for what you sell.
-    </p>
-    <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl mx-auto mt-4 mb-8">
-      Rank Labs is an SEO and AI Optimization team in Orlando, Florida. We work on the signals Google, Maps
-      and AI assistants weigh when they decide which local business to show — and we report the leads we can track.
-    </p>
-
-    <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3 justify-center items-stretch sm:items-center">
-      <a href="/contact/?intent=free-audit" class="btn-primary hero-primary text-base">See If You’re Getting Found on AI <span aria-hidden="true">→</span></a>
-      <a href="/#how-it-works" class="btn-secondary text-base">See How It Works</a>
-      <a href="tel:+14077438964" data-call-location="hero" class="btn-ghost-call text-sm self-center"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call (407) 743-8964</span></a>
-    </div>
-
-    <!-- Service scope and published pricing, not customer results. -->
-    <dl class="grid grid-cols-2 gap-6 max-w-lg mx-auto mt-9 sm:mt-12 pt-6 border-t border-white/10">
-      <div>
-        <dt class="text-xs sm:text-sm text-muted">Site checks every week</dt>
-        <dd class="text-lg sm:text-xl font-semibold text-white mt-1">60+</dd>
-      </div>
-      <div>
-        <dt class="text-xs sm:text-sm text-muted">Per Month</dt>
-        <dd class="text-lg sm:text-xl font-semibold text-white mt-1">From $399</dd>
-      </div>
-    </dl>
+<section class="relative pt-32 pb-20 px-6 overflow-hidden">
+  <div aria-hidden="true" class="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_top_right,rgba(124,58,237,0.18),transparent_65%)]"></div>
+  <div class="max-w-6xl mx-auto relative">
+    <p class="text-sm font-mono text-cyan-300 mb-6">FOR WEB &amp; MARKETING AGENCIES</p>
+    <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.08] max-w-5xl">Your agency’s delivery partner.<br /><span class="gradient-text">From websites to visibility.</span></h1>
+    <p class="text-xl sm:text-2xl mt-7 max-w-3xl">Websites &amp; hosting, SEO, Google Maps, and AI Optimization for web and marketing agencies and their local business clients — based in Orlando, Florida, serving agencies nationwide.</p>
+    <p class="text-muted text-lg mt-5 max-w-2xl">Bring an existing client site or hand off the website build, migration, and hosting to Rank Labs for seamless ongoing optimization. Start with one client and agree scope, approvals, communication, and billing together.</p>
+    <div class="flex flex-col sm:flex-row gap-3 mt-8"><a class="btn-primary" href="/contact/?topic=agency-partnership">Discuss an Agency Partnership</a><a class="btn-secondary" href="/agencies/">Explore the Agency Program</a></div>
+    <div class="mt-10 border-t border-white/10 pt-6 text-muted"><strong class="text-white">For Businesses</strong> · Looking for help with your own local business? <a class="text-cyan-300 underline underline-offset-4" href="/services/">Explore Services</a> &amp; <a class="text-cyan-300 underline underline-offset-4" href="/pricing/">Pricing</a>.</div>
   </div>
 </section>
-
-<!-- Second fold — Palloma v2: two illustrated sections -->
-<section id="why-found" class="py-20 sm:py-24 px-6 relative overflow-hidden border-y border-white/10 bg-surface/30" aria-labelledby="why-found-title">
-  <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_0%_0%,rgba(59,130,246,0.12),transparent_60%)]"></div>
-  <div class="max-w-6xl mx-auto relative min-w-0">
-    <div class="grid lg:grid-cols-2 gap-7 lg:gap-16 pb-12 sm:pb-16">
-      <div>
-        <div aria-hidden="true" class="w-12 h-1 rounded-full bg-gradient-to-r from-purple-500 to-cyan-400 mb-6"></div>
-<h2 id="why-found-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.12] max-w-lg text-balance">
-          Your Website Exists. But Can Anyone Find It?
-        </h2>
-      </div>
-      <div class="space-y-5 lg:pt-7">
-<p class="text-muted text-base sm:text-lg leading-relaxed">
-          Having a website doesn't mean your customers can find you.
-        </p>
-<p class="text-muted text-base sm:text-lg leading-relaxed">
-          Getting your business to show up on Google's first page, in AI-generated answers, and across other search engines takes more than just a great-looking website. It requires a comprehensive, ongoing strategy — one that has traditionally come with a big-company price tag.
-        </p>
-<p class="text-white text-base sm:text-lg leading-relaxed border-l-2 border-purple-400 pl-5">
-          Rank Labs is changing that. We're making advanced SEO and AI search optimization affordable for local businesses.
-        </p>
-      </div>
+<section class="px-6 py-20 bg-surface/50 border-y border-white/10">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-cyan-300 text-sm font-mono mb-4">TWO PARTNER PATHS</p>
+    <h2 class="text-3xl sm:text-4xl font-bold mb-10">A delivery partner. Your client relationship.</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <article class="gradient-border rounded-2xl p-7 sm:p-9"><h3 class="text-2xl font-semibold mb-4">Co-Managed Pilots</h3><p class="text-muted mb-6">You own client strategy and communication. Rank Labs delivers weekly SEO + AI Optimization reporting in the Visibility Report scope, or agreed ongoing implementation in the Full Management scope. Start with one client and define the handoffs together.</p><a href="/agencies/#partner-paths" class="text-cyan-300 underline underline-offset-4">Explore a co-managed pilot</a></article>
+      <article class="rounded-2xl border border-white/15 bg-surface p-7 sm:p-9"><h3 class="text-2xl font-semibold mb-4">Referral Partners</h3><p class="text-muted mb-6">Introduce a client who needs websites &amp; hosting, SEO, Google Maps, or AI Optimization. Rank Labs handles onboarding and delivery while respecting your agency relationship. We agree responsibilities and referral terms before work begins.</p><a href="/agencies/#partner-paths" class="text-cyan-300 underline underline-offset-4">Explore referrals</a></article>
     </div>
-<h3 class="text-2xl sm:text-3xl font-bold tracking-tight mb-7">
-          A Website Alone Isn't Enough. Here's Why.
-        </h3>
-    <div class="grid md:grid-cols-2 gap-5">
-<div class="rounded-2xl border border-cyan-400/20 bg-gradient-to-br from-cyan-500/10 to-surface/50 p-6 sm:p-8"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><p class="text-slate-300 text-base sm:text-lg leading-loose mt-5">
-          Google dominates online search. Approximately
-          <span class="inline-block text-white font-bold text-3xl sm:text-4xl tracking-tight align-baseline">91%</span>
-          of searches happen on Google, and only
-          <span class="inline-block text-white font-bold text-3xl sm:text-4xl tracking-tight align-baseline">0.63%</span>
-          of users click a result on the second page.
-        </p></div>
-<div class="rounded-2xl border border-purple-400/20 bg-gradient-to-br from-purple-500/10 to-surface/50 p-6 sm:p-8"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg><p class="text-slate-300 text-base sm:text-lg leading-loose mt-5">
-          AI is changing how customers find businesses. When Google displays an AI summary, only about
-          <span class="inline-block text-white font-bold text-3xl sm:text-4xl tracking-tight align-baseline">8%</span>
-          of users click a traditional search result.
-        </p></div>
-<p class="text-white text-lg sm:text-xl leading-relaxed max-w-4xl mt-8 mb-8">
-          The bottom line? If your business isn't visible where customers are searching, you're missing a lot of opportunities and losing market share.
-        </p>
+    <p class="text-muted mt-8 max-w-3xl">Partner pricing is quoted per agency based on scope and client volume. You choose per deal: bill your client and pay Rank Labs, or have Rank Labs bill the client directly and pay your agency a referral fee. <a href="/pricing/" class="text-cyan-300 underline">See direct retail pricing</a>.</p>
+  </div>
+</section>
+<section class="px-6 py-16">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-8">Two ways to handle the website.</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <article class="rounded-2xl border border-white/15 bg-surface p-7 sm:p-9"><h3 class="text-2xl font-semibold mb-4">Bring an existing client site</h3><p class="text-muted">Rank Labs works alongside a site your agency or another provider built and hosts. Keep the existing setup and agree access, approvals, and ongoing optimization together.</p></article>
+      <article class="rounded-2xl border border-white/15 bg-surface p-7 sm:p-9"><h3 class="text-2xl font-semibold mb-4">Hand off the build, migration &amp; hosting</h3><p class="text-muted">Rank Labs builds or migrates and hosts the client’s website, making weekly fixes, content updates, and AI Optimization seamless. Hand off site delivery and hosting as part of the scope we agree on together.</p></article>
     </div>
   </div>
 </section>
-
+<section id="services" class="px-6 py-20 scroll-mt-16">
+  <div class="max-w-6xl mx-auto"><p class="text-cyan-300 text-sm font-mono mb-4">WHAT RANK LABS DELIVERS</p><h2 class="text-3xl sm:text-4xl font-bold mb-10">A weekly process you can review.</h2>
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="border-t border-cyan-400/40 pt-6"><h3 class="text-xl font-semibold mb-3">Crawl &amp; prioritize</h3><p class="text-muted">A weekly technical crawl with 60+ checks, a prioritized fix list, and AI Optimization on-page scoring.</p></div>
+    <div class="border-t border-purple-400/40 pt-6"><h3 class="text-xl font-semibold mb-3">Track &amp; report</h3><p class="text-muted">Google organic and Maps rankings for tracked keywords, plus monthly comparisons. Optional GA4, Search Console, and Business Profile data with access.</p></div>
+    <div class="border-t border-blue-400/40 pt-6"><h3 class="text-xl font-semibold mb-3">Implement with approval</h3><p class="text-muted">Report-only means your team handles fixes. Agreed Full Management work adds implementation and content approved before publication.</p></div>
+  </div><p class="text-muted mt-8">{aiReadinessHonestyLine}</p></div>
+</section>
+<section id="how-it-works" class="px-6 py-20 bg-surface/50 scroll-mt-16">
+  <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12"><div><p class="text-cyan-300 text-sm font-mono mb-4">HOW IT WORKS</p><h2 class="text-3xl sm:text-4xl font-bold">Start with one client.<br />Build a working rhythm.</h2><a href="/contact/?topic=agency-partnership" class="btn-primary mt-8">Talk Through a Pilot</a></div>
+  <ol class="space-y-8 list-decimal pl-6 marker:text-cyan-300">
+    <li class="pl-2"><h3 class="text-xl font-semibold mb-2">Choose the scope</h3><p class="text-muted">Share the client’s goals and existing site or website needs. Agree the build, hosting, reporting, or implementation scope and get a custom agency quote.</p></li>
+    <li class="pl-2"><h3 class="text-xl font-semibold mb-2">Agree the handoffs</h3><p class="text-muted">Set access, hosting responsibilities, approvals, communication, and billing before work begins.</p></li>
+    <li class="pl-2"><h3 class="text-xl font-semibold mb-2">Review the work together</h3><p class="text-muted">Use weekly findings and monthly reporting to decide the next priorities and whether to expand the relationship.</p></li>
+  </ol></div>
+</section>
+<section id="results" class="px-6 py-20 scroll-mt-16"><div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10">
+  <div><p class="text-cyan-300 text-sm font-mono mb-4">TRANSPARENT REPORTING</p><h2 class="text-3xl font-bold mb-5">Clear scope. Visible work.</h2><p class="text-muted">Initial pilots use Rank Labs-branded reports. White-label reporting is planned for a later phase once partner demand is proven. Reporting separates on-page scores from live AI-answer checks; scores are not a promise of rankings or recommendations.</p></div>
+  <div class="rounded-2xl border border-cyan-400/20 bg-cyan-400/5 p-7"><h3 class="text-xl font-semibold mb-4">Your client stays your client.</h3><p class="text-muted">We never solicit or poach your agency’s clients, and we only deliver the scope we agree on together.</p><a href="/agencies/" class="inline-block mt-6 text-cyan-300 underline">Read the partnership details</a></div>
+</div></section>
 <section id="ads" class="py-20 sm:py-24 px-6 relative overflow-hidden" aria-labelledby="ads-title">
   <div class="max-w-6xl mx-auto relative grid md:grid-cols-2 gap-10 lg:gap-16 items-center">
     <div class="min-w-0">
@@ -106,8 +61,8 @@ import { aiReadinessHonestyLine } from '../data/visibilityReport';
       <p class="text-sm text-cyan-300 font-mono mb-4">WHAT WE DO</p>
       <h2 id="ads-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.12] text-balance mb-5">Get found where customers look.</h2>
       <p class="text-muted text-base sm:text-lg leading-relaxed mb-5">Rank Labs is an SEO and AI Optimization team in Orlando, Florida. We work on the signals Google, Maps and AI assistants weigh when they decide which local business to show.</p>
-      <p class="text-muted text-base sm:text-lg leading-relaxed mb-8">From weekly SEO audits and keyword tracking to schema markup and direct answers, we help your business get found — and we report the leads we can track.</p>
-      <a href="/contact/?intent=free-audit" class="btn-primary text-base">See If You’re Getting Found on AI <span aria-hidden="true">→</span></a>
+      <p class="text-muted text-base sm:text-lg leading-relaxed mb-8">From weekly SEO audits and keyword tracking to schema markup and direct answers, we support agencies and local businesses — and we report the leads we can track.</p>
+      <a href="/contact/?intent=free-audit" class="btn-primary text-base">Free AI Visibility Audit</a>
     </div>
     <div class="w-full max-w-[360px] mx-auto min-w-0">
       <video id="ads-video" class="w-full aspect-[9/16] object-contain rounded-2xl border border-white/10 bg-surface" controls playsinline preload="none" poster="/videos/ads/oct14.jpg" aria-label="Rank Labs short video featuring a Golden Doodle"><source src="/videos/ads/oct14.mp4" type="video/mp4" /></video>
@@ -170,301 +125,6 @@ import { aiReadinessHonestyLine } from '../data/visibilityReport';
   </script>
 </section>
 
-<section id="what-it-takes" class="py-20 sm:py-24 px-6 relative overflow-hidden" aria-labelledby="what-it-takes-title">
-  <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_85%_35%,rgba(168,85,247,0.08),transparent_60%)]"></div>
-  <div class="max-w-6xl mx-auto relative min-w-0">
-    <div class="max-w-3xl mb-9 sm:mb-12">
-      <div aria-hidden="true" class="w-12 h-1 rounded-full bg-gradient-to-r from-purple-500 to-cyan-400 mb-6"></div>
-<h2 id="what-it-takes-title" class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.12] text-balance mb-5">
-          What Does It Really Take to Get Found Online?
-        </h2><p class="text-muted text-base sm:text-lg leading-relaxed">
-          A comprehensive SEO + AI Optimization (AIO) strategy that includes:
-        </p>
-    </div>
-    <ul role="list" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 list-none p-0 mb-12 sm:mb-16">
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Schema markup and structured data</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a9 9 0 1 1 16 0M12 13l4-5"/><circle cx="12" cy="13" r="1"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Site speed, Core Web Vitals, crawlability, indexing and internal linking</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Comprehensive keyword strategy</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Cost-based and buyer-intent keywords</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5Zm9 0v5h5M8 12h8m-8 4h5"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Content strategy, blogs and pages that answer customers' questions</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Service and location landing pages</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Google Business Profile and consistent listings across directories</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Getting found in ChatGPT, Gemini, Perplexity and Google's AI answers</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16M8 14l4-4 3 2 5-7m-5 0h5v5"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Lead tracking and calls to action that turn visits into calls and bookings</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10m7 10V4m7 16v-7"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Monthly ranking and traffic reports</span></li>
-<li class="flex items-start gap-4 rounded-xl border border-white/10 bg-surface/60 p-5 sm:p-6 min-w-0 sm:col-span-2"><span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-blue-500/10"><svg aria-hidden="true" class="h-5 w-5 shrink-0 text-cyan-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z m-4 9 3 3 5-6"/></svg></span><span class="text-slate-300 text-base leading-relaxed">Website maintenance, security and backups, and much more</span></li>
-    </ul>
-    <div class="grid lg:grid-cols-2 gap-8 lg:gap-14 items-center border-t border-white/10 pt-12 sm:pt-16">
-      <div>
-<h3 class="text-2xl sm:text-3xl font-bold tracking-tight leading-tight mb-6">
-          SEO Isn't a One-Time Fix. It's an Ongoing Strategy.
-        </h3>
-<p class="text-muted text-base sm:text-lg leading-relaxed mb-5">
-          Search rankings change. Competitors evolve. AI search keeps advancing.
-        </p>
-<p class="text-muted text-base sm:text-lg leading-relaxed mb-5">
-          That's why Rank Labs crawls your site and runs 60+ checks every week, then works on what would improve your visibility.
-        </p><p class="text-white text-lg font-medium leading-relaxed mt-7">
-          Big-company SEO strategies. Local-business-friendly pricing.
-        </p>
-      </div>
-<div class="rounded-2xl border border-purple-400/30 p-6 sm:p-9 bg-[radial-gradient(ellipse_at_top_right,rgba(168,85,247,0.18),transparent_75%)] shadow-xl shadow-black/10">
-          <p class="text-muted text-base sm:text-lg leading-relaxed mb-4">
-            More visibility means more calls, more bookings and more customers.
-          </p>
-          <h3 class="text-2xl font-bold mb-3 break-words">
-            Is Your Website Ready to Be Found?
-          </h3>
-          <p class="text-muted text-base sm:text-lg leading-relaxed mb-6">
-            Discover how your website performs on Google and AI-powered search platforms and uncover opportunities you could be missing.
-          </p>
-          <a href="/contact/?intent=free-audit" class="btn-primary hero-primary text-base">Get Your FREE AI Optimization Audit <span aria-hidden="true">→</span></a>
-        </div>
-    </div>
-  </div>
-</section>
 
-<!-- What We Do — Found, Chosen, Booked, Measured -->
-<section id="services" class="py-24 px-6">
-  <div class="max-w-6xl mx-auto">
-    <div class="text-center mb-16">
-      <div class="text-sm text-cyan-300 font-mono mb-4">WHAT WE DO</div>
-      <h2 class="text-3xl md:text-4xl font-bold mb-4">Found. Chosen. Booked. Measured.</h2>
-      <p class="text-muted max-w-xl mx-auto">Rankings are a means, not the goal. Everything we do is aimed at one thing: more customers contacting you.</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-      {[
-        {
-          icon: '🔍',
-          title: 'Found: show up where buyers already look',
-          desc: 'When someone nearby needs what you do, they search Google, check Maps, or ask an AI assistant. We crawl your site and run 60+ checks every week, fix what holds you back (on Full Management), track Google and Maps rankings for the keywords we track for you, and do the AI Optimization work: schema, direct answers, AI-crawler access, and freshness.',
-        },
-        {
-          icon: '⭐',
-          title: 'Chosen: win the comparison',
-          desc: 'Buyers — and the assistants answering for them — compare reviews, hours, prices and how easy you are to reach. We check your business details across 10 listing sites, trace where they conflict with your site and Maps, and (on Full Management) resolve them at the source and keep them from drifting. We also optimize your Google Business Profile (Full Management) and track reviews on Google plus one other site.',
-        },
-        {
-          icon: '📅',
-          title: 'Booked: make the next step effortless',
-          desc: 'A one-tap call, a short form, or a booking link on every key page. Full Management adds service-area landing pages and an agent-ready booking path that an AI assistant can open for its user.',
-        },
-        {
-          icon: '📈',
-          title: 'Measured: see the leads we can track, not just rankings',
-          desc: 'Your monthly report compares your Google search, Business Profile, traffic, and the leads we can track with last month, using your GA4, Search Console, and Business Profile data when you give us access. We tell you plainly what we can and can\'t measure yet.',
-        },
-      ].map((service) => (
-        <div class="gradient-border rounded-xl p-6 hover:bg-surface-light/50 transition-colors">
-          <div class="text-3xl mb-4">{service.icon}</div>
-          <h3 class="font-semibold text-lg mb-2">{service.title}</h3>
-          <p class="text-sm text-muted leading-relaxed">{service.desc}</p>
-        </div>
-      ))}
-    </div>
-
-    <p class="text-center text-sm text-muted">
-      Plus weekly SEO audits, keyword tracking, schema markup, backlink monitoring, content, and full site management.
-    </p>
-  </div>
-</section>
-
-<!-- AI Optimization — how AI assistants decide who to name -->
-<section id="geo" class="py-24 px-6 bg-surface/30 relative overflow-hidden">
-  <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/5 via-purple-500/5 to-cyan-500/5"></div>
-  <div class="max-w-6xl mx-auto relative">
-    <div class="text-center mb-16">
-      <div class="text-sm text-cyan-300 font-mono mb-4">AI OPTIMIZATION</div>
-      <h2 class="text-3xl md:text-4xl font-bold mb-4">
-        How AI assistants decide<br/>
-        <span class="gradient-text">who to name.</span>
-      </h2>
-      <p class="text-muted max-w-2xl mx-auto">
-        ChatGPT, Claude, Gemini, Perplexity and Google's AI answers assemble a recommendation from many sources at once — your pages, your structured data, map listings, directories and reviews.
-        If those don't line up, the assistant has no confident answer to give, and someone else gets named. We score the on-page side every week and work through the rest as ongoing remediation, not a one-time ticket.
-        Beyond that, there's one more layer, being agent-ready (ASO): publishing your hours, prices, location, reviews and booking link as data, so an AI assistant can actually choose you.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
-      <!-- AI Optimization checklist (engine-neutral) -->
-      <div class="gradient-border rounded-2xl p-6 md:p-8 bg-gradient-to-b from-purple-500/5 to-transparent md:col-span-2">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 mb-5">
-          <div class="text-2xl font-bold">✅ AI Optimization — on-page signals</div>
-          <div class="text-xs text-purple-400 font-mono">What every AI assistant reads</div>
-        </div>
-        <ol class="space-y-3 grid grid-cols-1 sm:grid-cols-2 gap-x-6">
-          {[
-            { step: '01', label: 'Clear page descriptions', desc: 'Every page has a concise, accurate title and meta description.' },
-            { step: '02', label: 'Structured data', desc: 'Organization, LocalBusiness, and FAQ schema, so machines can tie your pages to one verified business, its service area and its services.' },
-            { step: '03', label: 'Direct-answer content', desc: 'Services, locations, FAQs, and prices written as clear answers.' },
-            { step: '04', label: 'AI-crawler access', desc: 'GPTBot, ClaudeBot, PerplexityBot, and Google-Extended allowed in robots.txt.' },
-            { step: '05', label: 'Entity agreement', desc: 'We cross-check how your business is described on your site, in your schema, and across maps and directories, and flag conflicts that make assistants unsure it\'s the same business.' },
-            { step: '06', label: 'Fresh content', desc: 'Current information and clear publish dates.' },
-            { step: '07', label: 'Fast, mobile-friendly pages', desc: 'Speed and Core Web Vitals checked every week.' },
-          ].map((item) => (
-            <li class="flex gap-3 text-sm">
-              <span class="text-purple-400 font-mono text-xs shrink-0 mt-0.5">{item.step}</span>
-              <div>
-                <div class="font-medium text-white text-sm">{item.label}</div>
-                <div class="text-muted text-sm leading-relaxed mt-0.5">{item.desc}</div>
-              </div>
-            </li>
-          ))}
-        </ol>
-        <p class="text-xs text-muted mt-4">{aiReadinessHonestyLine}</p>
-      </div>
-
-      <!-- Agent-Ready (ASO) -->
-      <div class="gradient-border rounded-2xl p-6 md:p-8 bg-gradient-to-b from-cyan-500/5 to-transparent md:col-span-2">
-        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 mb-5">
-          <div class="text-2xl font-bold">🎯 Agent-Ready (ASO)</div>
-          <div class="text-xs text-cyan-400 font-mono">Agentic Search Optimization · make it easy for an AI assistant to pick you</div>
-        </div>
-        <p class="text-sm text-muted mb-4">Make it easy for an AI assistant to pick you and start a booking. When an assistant is asked to find an open business and start a booking, it needs your hours, prices, location, reviews and booking link as machine-readable data.</p>
-        <ol class="space-y-3 grid grid-cols-1 sm:grid-cols-2 gap-x-6">
-          {[
-            { step: '01', label: 'Machine-Readable Hours & Location', desc: 'Your hours, address and coordinates as structured data — so an agent can tell if you\'re open and where to send a customer.' },
-            { step: '02', label: 'Exact-Price Service Menu', desc: 'Every service listed with a real price, not a range — "$1,275" beats "affordable."' },
-            { step: '03', label: 'Reviews & Ratings Marked Up', desc: 'Your rating and reviews as data an AI can read and attribute to you.' },
-            { step: '04', label: 'Verified Profile Connections', desc: 'Your Google, Instagram and directory profiles linked to your site, so AI cross-references your identity.' },
-            { step: '05', label: 'Machine-Reachable Booking Entry Point', desc: 'A stable, deep-linkable booking or enquiry page an agent can open for its user.' },
-            { step: '06', label: 'Hours and lead times, when published', desc: 'If your site publishes hours or lead-time text as data, we score that. We do not track live openings.' },
-          ].map((item) => (
-            <li class="flex gap-3 text-sm">
-              <span class="text-cyan-400 font-mono text-xs shrink-0 mt-0.5">{item.step}</span>
-              <div>
-                <div class="font-medium text-white text-sm">{item.label}</div>
-                <div class="text-muted text-sm leading-relaxed mt-0.5">{item.desc}</div>
-              </div>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </div>
-
-    <!-- Why now -->
-    <div class="max-w-4xl mx-auto">
-      <div class="text-center">
-        <h3 class="text-xl font-bold mb-2">Why now</h3>
-        <p class="text-muted text-sm">People are starting to ask AI assistants for recommendations as well as searching Google. Assistants change what they read and how they weigh it, and your listings drift over time — so getting found is something you measure and maintain, not a box you tick once.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- How It Works -->
-<section id="how-it-works" class="py-24 px-6 bg-surface/30">
-  <div class="max-w-4xl mx-auto">
-    <div class="text-center mb-16">
-      <div class="text-sm text-cyan-300 font-mono mb-4">HOW IT WORKS</div>
-      <h2 class="text-3xl md:text-4xl font-bold mb-4">From search to booked customer, in four steps</h2>
-      <p class="text-muted">No complicated onboarding. No endless meetings. Just steady work you can see.</p>
-    </div>
-
-    <div class="space-y-8">
-      {[
-        { step: '01', title: 'Found', desc: 'Show us your site. We audit it and your listings: 60+ checks every week plus your AI Optimization on-page score. A person reviews the request and we send the report when it is ready. Existing site? On Full Management we migrate it with no downtime.' },
-        { step: '02', title: 'Chosen', desc: 'We fix what makes you hard to pick: conflicting details across your site, maps and directories, weak review signals, unclear services and prices. On Full Management we do the fixes; on the Visibility Report you get a prioritized list.' },
-        { step: '03', title: 'Booked', desc: 'We make it easy to act on every key page: one-tap call, short form, booking link, and a path an AI assistant can open.' },
-        { step: '04', title: 'Measured', desc: 'Every week you see what changed. Every month you see your search, Business Profile, traffic, and the leads we can track against last month, in plain English. When something can\'t be measured yet, we say so.' },
-      ].map((item) => (
-        <div class="flex gap-6 items-start">
-          <div class="text-4xl font-bold gradient-text font-mono shrink-0">{item.step}</div>
-          <div>
-            <h3 class="font-semibold text-xl mb-2">{item.title}</h3>
-            <p class="text-muted">{item.desc}</p>
-          </div>
-        </div>
-      ))}
-    </div>
-  </div>
-</section>
-
-<!-- Results -->
-<section id="results" class="py-24 px-6">
-  <div class="max-w-4xl mx-auto text-center">
-    <div class="text-sm text-cyan-300 font-mono mb-4">THE RESULTS</div>
-    <h2 class="text-3xl md:text-4xl font-bold mb-4">What Your Business Gets</h2>
-    <p class="text-muted mb-16 max-w-xl mx-auto">
-      Weekly work you can see, reported in plain English, without agency overhead.
-    </p>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-      {[
-        { value: 'Reviewed', label: 'Every audit request' },
-        { value: '60+', label: 'Site checks every week' },
-        { value: 'Weekly', label: 'Updates & Optimizations' },
-        { value: 'Month-to-month', label: 'Visibility Report plan', small: true },
-      ].map((stat) => (
-        <div>
-          <div class={`${stat.small ? 'text-2xl' : 'text-3xl'} font-bold gradient-text mb-1`}>{stat.value}</div>
-          <div class="text-sm text-muted">{stat.label}</div>
-        </div>
-      ))}
-    </div>
-  </div>
-</section>
-
-<!-- Pricing -->
-<Pricing>
-    <!-- Site Builds -->
-    <div class="mt-16 max-w-lg mx-auto">
-      <div class="text-sm text-cyan-300 font-mono mb-2">ONE-TIME</div>
-      <h3 class="text-xl font-bold mb-2">Site Builds & Migration</h3>
-      <p class="text-muted text-sm mb-6">Custom sites on a global edge network. Or bring your existing site — we'll migrate it seamlessly.</p>
-      <div class="space-y-3 text-left">
-        {[
-          { pages: 'Landing Page', price: '$1,249', desc: 'Single-page site. Perfect for product launches or lead gen.' },
-          { pages: 'Up to 5 Pages', price: '$2,499', desc: 'Home, About, Services, Blog, Contact — the full stack.' },
-          { pages: 'Site Migration', price: '$999', desc: 'Moving from Wix, Squarespace, WordPress? We handle DNS, content, and redirects without downtime.' },
-          { pages: '6+ Pages', price: 'Custom', desc: 'Complex sites, e-commerce, dashboards. Let\'s talk.' },
-        ].map((tier) => (
-          <div class="flex items-center justify-between gap-4 gradient-border rounded-xl p-4 min-w-0">
-            <div class="min-w-0">
-              <div class="font-semibold text-sm">{tier.pages}</div>
-              <div class="text-xs text-muted break-words">{tier.desc}</div>
-            </div>
-            <div class="text-lg font-bold gradient-text shrink-0">{tier.price}</div>
-          </div>
-        ))}
-      </div>
-      <a href="/contact/" class="btn-secondary inline-block mt-8">Tell Us What You Need →</a>
-    </div>
-</Pricing>
-
-<!-- CTA -->
-<section class="py-24 px-6">
-  <div class="max-w-2xl mx-auto text-center">
-    <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready for more calls from people already looking?</h2>
-    <p class="text-muted mb-4">
-      Get a free AI Optimization audit: where Google, Maps and AI assistants see conflicting or missing signals about your business, and what to fix first.
-    </p>
-    <p class="text-xs text-muted mb-8">{aiReadinessHonestyLine}</p>
-    <a href="/contact/?intent=free-audit" class="btn-primary text-lg">See If You’re Getting Found on AI →</a>
-    <a href="tel:+14077438964" data-call-location="cta" class="btn-primary block mt-5">Call (407) 743-8964</a>
-  </div>
-</section>
-
+<section class="px-6 pb-20"><div class="max-w-6xl mx-auto gradient-border rounded-2xl p-7 sm:p-12"><p class="text-sm font-mono text-cyan-300 mb-4">FOR DIRECT BUSINESSES</p><h2 class="text-3xl font-bold mb-4">Your own business needs visibility?</h2><p class="text-muted max-w-2xl mb-7">Work directly with Rank Labs on SEO, Google Maps, and AI Optimization. Explore the services, compare published retail plans, or start with a Free AI Visibility Audit.</p><div class="flex flex-col sm:flex-row flex-wrap gap-3"><a href="/services/" class="btn-secondary">Explore Services</a><a href="/pricing/" class="btn-secondary">View Retail Pricing</a><a href="/contact/?intent=free-audit" class="btn-primary">Free AI Visibility Audit</a></div></div></section>
 </Layout>
-
-<style>
-  /* Homepage-only brand ground; shared pages retain their existing styling. */
-  :global(body) {
-    background-color: #0A0F17;
-    color: #FFFFFF;
-  }
-
-  .hero-primary {
-    background-image: linear-gradient(135deg, #A855F7, #3B82F6);
-  }
-
-  .hero-primary:hover {
-    background-image: linear-gradient(135deg, #8B5CF6, #3B82F6);
-  }
-
-  section[id] {
-    scroll-margin-top: 5rem;
-  }
-</style>
