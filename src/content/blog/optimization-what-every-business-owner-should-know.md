@@ -59,7 +59,7 @@ You can't manage what you don't measure. A weekly AI Optimization on-page score 
 
 ## Getting Started with Optimization
 
-The first step is the simplest: find out where you stand. A free AI Optimization audit from Rank Labs shows what your site tells Google and AI assistants today, in a single plain-English report with no jargon and no obligation.
+The first step is the simplest: find out where you stand. A Free AI Visibility Audit from Rank Labs shows what your site tells Google and AI assistants today, in a single plain-English report with no jargon and no obligation.
 
 Optimization isn't a one-time project. It's an ongoing strategy that gets stronger the longer you commit to it. But the businesses that start now — while the AI search landscape is still being defined — are the ones that will own their categories tomorrow.
 

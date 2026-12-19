@@ -5,7 +5,7 @@ import { aiReadinessHonestyLine } from '../data/visibilityReport';
 // Every question below is also rendered visibly in the Q&A section of this page.
 const faqs = [
   {
-    q: 'What does the free AI Optimization audit cover?',
+    q: 'What does the Free AI Visibility Audit cover?',
     a: "It's a plain-English review of how well your website gives search engines and AI assistants what they need to understand and recommend you. It's the same AI Optimization on-page score used in our reports, built from schema markup, direct-answer structure, AI-crawler access, and freshness.",
   },
   {
@@ -32,7 +32,7 @@ const faqSchema = {
 };
 ---
 
-<Layout title="Contact Rank Labs — Free AI Optimization Audit" description="Request a free AI Optimization audit or ask a question. Call (407) 743-8964 or use the form. Based in Orlando, Florida; serving businesses across the US.">
+<Layout title="Contact Rank Labs — Agency Partnerships & Free AI Visibility Audit" description="Discuss an agency partnership, request a Free AI Visibility Audit, or ask a question. Call (407) 743-8964 or use the form. Based in Orlando, Florida; serving businesses across the US.">
 
 <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 
@@ -41,7 +41,7 @@ const faqSchema = {
     <div class="text-sm text-cyan-300 font-mono mb-4">GET IN TOUCH</div>
     <h1 class="text-4xl md:text-5xl font-bold mb-4">Let's <span class="gradient-text">Talk</span></h1>
     <p class="text-lg text-muted mb-12">
-      Want more calls and bookings? Ask for a free AI Optimization audit, or just ask us a question. Drop us a message.
+      Tell us about an agency partnership or request a Free AI Visibility Audit for your local business. Share your goals and the client or site you have in mind.
     </p>
     <p class="text-sm text-muted mb-8">
       Rank Labs is based in Orlando, Florida and works with businesses across the United States. You can also email
@@ -54,21 +54,26 @@ const faqSchema = {
       <p class="text-xs text-muted mt-1 break-words">Covers SEO + AI Optimization (on-page). You handle all fixes — Rank Labs makes no changes to your site.</p>
     </div>
 
+    <div id="agency-banner" class="hidden mb-6 rounded-xl border border-cyan-400/40 bg-cyan-400/10 p-4 text-left" role="status">
+      <p class="font-semibold">Agency Partnership Inquiry</p>
+      <p class="text-sm text-muted mt-1">Tell us about your agency and the client(s) you'd like to discuss.</p>
+    </div>
+
     <form id="contact-form" class="text-left space-y-5">
       <div>
-        <label class="block text-sm font-medium mb-2">Name *</label>
+        <label for="name" class="block text-sm font-medium mb-2">Name *</label>
         <input type="text" id="name" name="name" required class="w-full bg-surface border border-white/25 rounded-lg px-4 py-3 text-base sm:text-sm focus:outline-none focus:border-purple-500 transition-colors" placeholder="Your name">
       </div>
       <div>
-        <label class="block text-sm font-medium mb-2">Email *</label>
+        <label for="email" class="block text-sm font-medium mb-2">Email *</label>
         <input type="email" id="email" name="email" required class="w-full bg-surface border border-white/25 rounded-lg px-4 py-3 text-base sm:text-sm focus:outline-none focus:border-purple-500 transition-colors" placeholder="you@example.com">
       </div>
       <div>
-        <label class="block text-sm font-medium mb-2">Website (optional)</label>
+        <label for="url" class="block text-sm font-medium mb-2">Website (optional)</label>
         <input type="url" id="url" name="url" class="w-full bg-surface border border-white/25 rounded-lg px-4 py-3 text-base sm:text-sm focus:outline-none focus:border-purple-500 transition-colors" placeholder="https://yoursite.com">
       </div>
       <div>
-        <label class="block text-sm font-medium mb-2">Message</label>
+        <label for="message" class="block text-sm font-medium mb-2">Message</label>
         <textarea id="message" name="message" rows="4" class="w-full bg-surface border border-white/25 rounded-lg px-4 py-3 text-base sm:text-sm focus:outline-none focus:border-purple-500 transition-colors resize-none" placeholder="Tell us about your project, goals, or just say hi..."></textarea>
       </div>
 
@@ -106,7 +111,7 @@ const faqSchema = {
     </div>
 
     <div>
-      <h2 class="text-2xl font-bold mb-4">What the free AI Optimization audit covers</h2>
+      <h2 class="text-2xl font-bold mb-4">What the Free AI Visibility Audit covers</h2>
       <p class="text-muted mb-4">
         The audit uses the same AI Optimization on-page score that appears in our paid reports, with a sub-score for
         each of four assistants (ChatGPT, Gemini, Claude, Perplexity) built from the same on-page checks. It looks at four things:
@@ -180,6 +185,13 @@ const faqSchema = {
   const rawIntent = (new URLSearchParams(window.location.search).get('intent') || '').toLowerCase();
   const intent = INTENTS.includes(rawIntent) ? rawIntent : '';
 
+  const agencyInquiry = new URLSearchParams(window.location.search).get('topic') === 'agency-partnership';
+  if (agencyInquiry) {
+    document.getElementById('agency-banner').classList.remove('hidden');
+    const msg = document.getElementById('message');
+    if (!msg.value) msg.value = "I'd like to discuss an agency partnership. Our agency: … Client site(s): … Interested in: co-managed pilot or referral. Delivery needs: …";
+  }
+
   if (planLabel) {
     document.getElementById('plan-label').textContent = 'Plan: ' + planLabel;
     document.getElementById('plan-banner').classList.remove('hidden');
@@ -208,6 +220,10 @@ const faqSchema = {
 
     if (planLabel && !data.notes.includes('Plan: ' + planLabel)) {
       data.notes = ('Plan: ' + planLabel + '\n\n' + data.notes).trim();
+    }
+
+    if (agencyInquiry) {
+      data.notes = ('Topic: Agency Partnership\n\n' + data.notes).trim();
     }
 
     if (!data.name || !data.email) {

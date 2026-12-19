@@ -8,6 +8,19 @@ import { aiReadinessHonestyLine } from '../data/visibilityReport';
 <Layout title="Pricing — SEO & AI Optimization Plans — Rank Labs" description="Rank Labs pricing: Visibility Report $399/mo (month-to-month, SEO + AI Optimization, report only) or Full Management $1,249/mo (we do the work).">
   <div class="pt-16">
     <Pricing headingLevel="h1">
+      <aside class="mt-12 rounded-2xl border border-cyan-400/30 bg-cyan-400/5 p-6 sm:p-8 text-left">
+        <p class="text-sm font-mono text-cyan-300 mb-3">FOR AGENCY PARTNERS</p>
+        <h2 class="text-2xl font-bold mb-3">Are you a web design or dev agency?</h2>
+        <p class="text-muted mb-6">The plans above are direct-to-business retail pricing. Partner quotes are custom per agency based on delivery model, scope, and client volume. Start with a co-managed pilot or referral.</p>
+        <div class="flex flex-col sm:flex-row flex-wrap gap-3"><a href="/agencies/" class="btn-secondary">Explore the Agency Program</a><a href="/contact/?topic=agency-partnership" class="btn-primary">Discuss an Agency Partnership</a></div>
+      </aside>
+      <section class="mt-12 text-left">
+        <h2 class="text-2xl font-bold mb-6">Site Builds &amp; Migration — Direct Retail</h2>
+        <dl class="grid sm:grid-cols-2 gap-4">
+          {[{name: 'Landing Page', price: '$1,249'}, {name: 'Up to 5 Pages', price: '$2,499'}, {name: 'Site Migration', price: '$999'}, {name: '6+ Pages', price: 'Custom'}].map(item => <div class="border border-white/15 rounded-xl p-5"><dt class="text-muted">{item.name}</dt><dd class="text-2xl font-semibold mt-2">{item.price}</dd></div>)}
+        </dl>
+        <p class="text-muted mt-5">See <a href="/services/" class="text-cyan-300 underline">site build and migration scope</a> or <a href="/contact/" class="text-cyan-300 underline">discuss your site</a>.</p>
+      </section>
       <div id="visibility-report-scope" class="mt-16 max-w-4xl mx-auto gradient-border rounded-2xl p-6 sm:p-8 text-left scroll-mt-20">
         <div class="text-sm text-purple-300 font-mono mb-2">$399/MO · MONTH-TO-MONTH · REPORT ONLY</div>
         <h2 class="text-2xl font-bold mb-2 break-words">Everything in the Rank Labs Visibility Report</h2>
