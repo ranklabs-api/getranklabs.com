@@ -2,14 +2,20 @@
 import Layout from '../../layouts/Layout.astro';
 import { serviceAreas } from '../../data/serviceAreas';
 ---
-<Layout title="Orlando Metro SEO & AI Optimization Service Areas — Rank Labs" description="Explore Rank Labs service areas across the Orlando metro. Local SEO, Generative Engine Optimization and Agentic Search Optimization from our Orlando base.">
+<Layout title="Nationwide & Orlando Metro Service Areas — Rank Labs" description="Based in Orlando, Florida, Rank Labs serves web and marketing agencies and local businesses nationwide, including our home Central Florida and Orlando metro service areas.">
   <section class="pt-32 pb-20 px-6">
     <div class="max-w-4xl mx-auto">
-      <p class="text-sm text-cyan-300 font-mono mb-4">ORLANDO METRO SERVICE AREAS</p>
+      <p class="text-sm text-cyan-300 font-mono mb-4">ORLANDO, FLORIDA BASED · NATIONWIDE SERVICE</p>
       <h1 class="text-4xl md:text-5xl font-bold mb-6">Local visibility, with <span class="gradient-text">your customers in mind</span></h1>
-      <p class="text-lg text-muted mb-6">Rank Labs is based in Orlando, FL. We serve businesses across the surrounding metro with SEO, Generative Engine Optimization (GEO) and Agentic Search Optimization (ASO). These communities are service areas, not separate offices.</p>
+      <p class="text-lg text-muted mb-6">Rank Labs is based in Orlando, Florida. We serve web and marketing agencies and local businesses nationwide, alongside our home Central Florida and Orlando metro service areas. Our work includes SEO, Generative Engine Optimization (GEO) and Agentic Search Optimization (ASO). These communities are service areas, not separate offices.</p>
       <p class="text-muted mb-8">Choose a city to explore practical customer questions and service-page priorities. Each page uses a different business context to show how search visibility, clear answers and a usable enquiry path fit together. Your actual plan starts with the services and coverage your business can support.</p>
       <a href="/services/" class="btn-secondary mb-12">Explore our services</a>
+      <section class="gradient-border rounded-xl border border-white/10 p-6 sm:p-8 mb-12">
+        <p class="text-sm text-cyan-300 font-mono mb-4">REMOTE DELIVERY ACROSS THE U.S.</p>
+        <h2 class="text-2xl font-bold mb-4">Nationwide (United States)</h2>
+        <p class="text-muted mb-6">We deliver websites &amp; hosting, SEO, Google Maps, and AI Optimization remotely for web and marketing agencies and local businesses across the United States. Work with our Orlando-based team wherever your business serves customers.</p>
+        <div class="flex flex-col sm:flex-row flex-wrap gap-4"><a href="/agencies/" class="btn-primary">For agencies</a><a href="/contact/?topic=agency-partnership" class="btn-secondary">Discuss a partnership</a></div>
+      </section>
       <h2 class="text-2xl font-bold mb-6">Cities we serve</h2>
       <ul class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
         {serviceAreas.map((city) => <li class="border border-white/10 rounded-xl p-6"><h3 class="text-xl font-semibold mb-3"><a href={`/service-areas/${city.slug}/`} class="text-cyan-300 hover:underline">{city.name}, FL <span aria-hidden="true">→</span></a></h3><p class="text-muted">{city.focus}</p></li>)}
